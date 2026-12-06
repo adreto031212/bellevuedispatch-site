@@ -4,6 +4,9 @@
 
 ## Key pages
 - [This week in Bellevue](https://www.bellevuedispatch.com/this-week/): the dated items for the current week, updated every Thursday
+- [Bellevue road closures this week](https://www.bellevuedispatch.com/road-closures/): planned road, lane, ramp and transit closures, each with its agency notice
+- [Things to do in Bellevue this weekend](https://www.bellevuedispatch.com/this-weekend/): Friday to Sunday, dated and linked to each organizer
+- [What's being built in Bellevue](https://www.bellevuedispatch.com/whats-being-built/): land-use applications, hearings and comment deadlines by street and file number
 - [Bellevue news](https://www.bellevuedispatch.com/news/): every story, newest first
 - [Reader asked](https://www.bellevuedispatch.com/asked/): readers' questions answered from the public record
 - [Standards](https://www.bellevuedispatch.com/standards/): publisher, sources, sponsors, corrections
